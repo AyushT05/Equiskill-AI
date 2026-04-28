@@ -1,0 +1,15 @@
+[submodule "core"]
+	path = core
+	url = https://github.com/AyushT05/Equiskill.git
+[submodule "student-app"]
+	path = student-app
+	url = https://github.com/AyushT05/Equiskill-Student.git
+[submodule "course-engine"]
+	path = course-engine
+	url = https://github.com/AyushT05/equiskill-course.git
+[submodule "chat-service"]
+	path = chat-service
+	url = https://github.com/AyushT05/Equiskill-Chat.git
+[submodule "lms"]
+	path = lms
+	url = https://github.com/AyushT05/Equiskill-LMS.git
