@@ -44,6 +44,12 @@ Instructor interaction:
 * Students can communicate directly with instructors after purchasing a course
 * Enables real-time doubt resolution and guided learning
 
+<p align="center">
+  <img src="images/Equiskill-home.jpg" width="75%" />
+</p>
+
+<p align="center"><em>Browse and access structured courses across subjects, levels, and languages.</em></p>
+
 ---
 
 ### 2. AI Exam Preparation Tool
@@ -62,6 +68,13 @@ Generated outputs:
 * Question banks
 
 This reduces manual effort and enables targeted exam preparation.
+
+<p align="center">
+  <img src="images/Equiskill-Exam-prep.jpg" width="45%" />
+  <img src="images/Equiskill-Exam-prep-overview.png" width="45%" />
+</p>
+
+<p align="center"><em>Generate personalized study material and track performance instantly.</em></p>
 
 ---
 
@@ -84,6 +97,13 @@ Outputs:
 
 This enables scalable content creation without traditional overhead.
 
+<p align="center">
+  <img src="images/Equiskill-Course-Gen-page.jpg" width="45%" />
+  <img src="images/Equiskill-Course.jpg" width="45%" />
+</p>
+
+<p align="center"><em>Create fully structured courses tailored to user preferences using AI.</em></p>
+
 ---
 
 ### 4. AI Notes Summarizer and Doubt Solver
@@ -104,6 +124,13 @@ Additional feature:
 
 * Export full conversations as documents
 
+<p align="center">
+  <img src="images/Equiskill-notes-summarizer.jpg" width="45%" />
+  <img src="images/Equiskill-Note-Summarizer-overview.jpg" width="45%" />
+</p>
+
+<p align="center"><em>Turn static notes into interactive, AI-assisted learning sessions.</em></p>
+
 ---
 
 ### 5. Discussion Platform
@@ -118,79 +145,28 @@ Features:
 
 This promotes collaborative learning within the platform.
 
----
-
-## Platform Preview
-
-### Core Platform (Home)
-
-<p align="center">
-  <img src="images/Equiskill-home.jpg" width="75%" />
-</p>
-
----
-
-### AI Exam Preparation Tool
-
-<p align="center">
-  <img src="images/Equiskill-Exam-prep.jpg" width="45%" />
-  <img src="images/Equiskill-Exam-prep-overview.png" width="45%" />
-</p>
-
----
-
-### AI Course Generator
-
-<p align="center">
-  <img src="images/Equiskill-Course-Gen-page.jpg" width="45%" />
-  <img src="images/Equiskill-Course.jpg" width="45%" />
-</p>
-
----
-
-### AI Notes Summarizer
-
-<p align="center">
-  <img src="images/Equiskill-notes-summarizer.jpg" width="45%" />
-  <img src="images/Equiskill-Note-Summarizer-overview.jpg" width="45%" />
-</p>
-
----
-
-### Discussion Platform
-
 <p align="center">
   <img src="images/Equiskill-Discussions.jpg" width="75%" />
 </p>
 
+<p align="center"><em>Engage in structured discussions and resolve doubts collaboratively.</em></p>
 
 ---
 
 ## Tech Stack
 
-Frontend:
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nextjs,react,nodejs,prisma,postgres,ts" />
+</p>
 
-* Next.js
-
-Backend and AI:
-
-* Gemini AI (LLM API)
-* Convex DB (chat storage and PDF chunking)
-
-Databases:
-
-* Prisma ORM
-* Drizzle ORM
-* Neon DB
-* Aiven Cloud
-
-File Handling:
-
-* UploadThing
-
-Authentication:
-
-* Clerk
+<p align="center">
+  <img src="https://img.shields.io/badge/Gemini%20AI-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Convex-000000?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Clerk-6C47FF?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/UploadThing-FF6B6B?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Drizzle-000000?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/NeonDB-00E599?style=for-the-badge"/>
+</p>
 
 ---
 
